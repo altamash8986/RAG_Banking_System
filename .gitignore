@@ -1,0 +1,13 @@
+# Environment variables & secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/
+
+# Local databases
+chroma_db/
+banking.db
