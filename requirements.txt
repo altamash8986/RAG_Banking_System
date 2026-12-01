@@ -1,0 +1,15 @@
+
+fastapi
+uvicorn[standard]
+python-dotenv
+
+langchain
+langchain-core
+langchain-groq
+langgraph
+
+chromadb
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+
